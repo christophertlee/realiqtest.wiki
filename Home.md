@@ -1,1 +1,1 @@
-Welcome to the realiqtest wiki!
+Welcome to the realiqtest wiki! https://realiqtest.net
